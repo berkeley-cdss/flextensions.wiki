@@ -2,20 +2,22 @@
 After login to the Flextensions, in courses page:
 1. Click **Import courses from canvas**.  
 ![image](https://github.com/user-attachments/assets/064c49d0-b746-4bc5-86de-805c8dc5b71d)
+> If you are not already an instructor in a Course and need to import a Course, click the blue text in "If you are an instructor, import a course" to be redirected to the Import Courses page.
 
-2. On the new page,toggle the switch on the left of any Canvas course you'd like to import.  
+
+2. On the new page, toggle the switch on the left of any Canvas course you'd like to import.  
 ![image](https://github.com/user-attachments/assets/ea821e4d-cde3-40e3-badb-744874774d46)
 
-3. Click **Import Selected Cources** to complete the import.  
+3. Click **Import Selected Courses** to complete the import.
   >⚠️ Courses you are enrolled in but cannot set up extensions for will be listed at the 
   >bottom of the page for reference.
 ## Course Assignments
-On the course page,Click on the blue course name links (e.g., CS 161, CS 168) to access the management page for each course.
+On the course page, Click on the blue course name links (e.g., CS 161, CS 168) to access the management page for each course.
 
 ![image](https://github.com/user-attachments/assets/3b0c10c8-1fdb-4188-a5b8-b1e215eb7efc)
 
 ### Syncing Assignments
-Click "**Sync Assginments**" to sync all assginments from bcourse
+Click "**Sync Assignments**" to sync all assignments from bourses
 ### Enabling Assignments
 To make an assignment visible to students for extension requests, toggle the **Enable switch** on the right side of the assignment row.
   >📝 If the course is still disabled, you will see a warning banner. You must first 
