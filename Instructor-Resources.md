@@ -1,5 +1,5 @@
 ## Importing a Course
-After login to the Flextensions,in courses page:
+After login to the Flextensions, in courses page:
 1. Click **Import courses from canvas**.  
 ![image](https://github.com/user-attachments/assets/064c49d0-b746-4bc5-86de-805c8dc5b71d)
 
