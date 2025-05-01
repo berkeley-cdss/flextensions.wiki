@@ -71,10 +71,28 @@ Instructors can control how and when extension requests are automatically approv
   &nbsp;&nbsp;Sets a per-student limit on how many extension requests can be auto-approved for the course.
 Enter ``0`` to allow unlimited auto-approved requests.
 ## Course Email Settings
-   >Note: This feature is currently under construction and may not be active.
-### Course Email Setup
-### Email template Setup
+   The **Email Settings** tab in **Settings** page allows instructors to configure how Flextensions sends email notifications related to extension requests. This includes specifying a reply-to address and customizing the content of email templates.
+![image](https://github.com/user-attachments/assets/ce960eae-b893-48b6-abbd-d47a9f551f70)
 
+### Course Email Setup
+Instructors can choose to enable or disable email notifications.
+When enabled, Flextensions will automatically send an email to students when their extension request is approved or denied.
+
+You can also enter a Course Reply Email Address, which will be used as the "reply-to" address in outgoing emails. Students can respond to this address if they have questions about their request.
+
+💡 Make sure the email address you provide is valid and monitored by your course staff.
+### Email template Setup
+Click **Email Settings** tab and you can customize both the subject line and email body of the messages sent to students. Use the dynamic variables provided to include personalized content such as student names, assignment titles, and status.
+![image](https://github.com/user-attachments/assets/c9f71461-946a-4971-9263-c0e6adc7c0dc)
+
+Available variables include:
+- **Student Information**  
+```{{student_name}}, {{student_email}}, {{student_id}}```
+- **Course Information**  
+```{{course_name}}, {{course_code}}, {{assignment_name}}```
+- **Extension Information**  
+```{{original_due_date}}, {{new_due_date}}, {{extension_days}}, {{status}}```  
+Click **Reset to Default** to restore the original system template if needed.
 ## Course Extension Request Form
 The **Form** tab allows instructors to customize the extension request form that students will use. You can add clarifying descriptions, request additional documentation, or define your own questions.
 ### Writing Custom Descriptions
