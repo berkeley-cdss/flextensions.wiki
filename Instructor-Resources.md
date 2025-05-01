@@ -71,7 +71,8 @@ Instructors can control how and when extension requests are automatically approv
   &nbsp;&nbsp;Sets a per-student limit on how many extension requests can be auto-approved for the course.
 Enter ``0`` to allow unlimited auto-approved requests.
 ## Course Email Settings
-   The **Email Settings** tab in **Settings** page allows instructors to configure how Flextensions sends email notifications related to extension requests. This includes specifying a reply-to address and customizing the content of email templates.
+   The **Email Settings** tab in **Settings** page allows instructors to configure how Flextensions sends email notifications related to extension requests. This includes specifying a reply-to address and customizing the content of email templates.  
+
 ![image](https://github.com/user-attachments/assets/ce960eae-b893-48b6-abbd-d47a9f551f70)
 
 ### Course Email Setup
@@ -82,7 +83,8 @@ You can also enter a Course Reply Email Address, which will be used as the "repl
 
 💡 Make sure the email address you provide is valid and monitored by your course staff.
 ### Email template Setup
-Click **Email Settings** tab and you can customize both the subject line and email body of the messages sent to students. Use the dynamic variables provided to include personalized content such as student names, assignment titles, and status.
+Click **Email Settings** tab and you can customize both the subject line and email body of the messages sent to students. Use the dynamic variables provided to include personalized content such as student names, assignment titles, and status.  
+
 ![image](https://github.com/user-attachments/assets/c9f71461-946a-4971-9263-c0e6adc7c0dc)
 
 Available variables include:
