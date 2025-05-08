@@ -1,10 +1,3 @@
----
-title: Flextensions - Assignment Extension Management for UC Berkeley
-permalink: /
----
-<!-- NOTE to Authors: all absolute URLs should start with /flextensions/
--->
-
 # Welcome to [Flextensions][flextensions] 👋
 
 [**Flextensions**][flextensions] is your one-stop solution to manage and access assignment extensions across all your UC Berkeley courses. Whether you're course staff or a student, Flextensions streamlines extension workflows and makes extension data easy to access and manage.
