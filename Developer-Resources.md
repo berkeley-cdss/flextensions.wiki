@@ -64,7 +64,7 @@ With Overmind, you can run `$make dev` or `$make`
 2. Click `admin` on the sidebar on the left, then Click `UC Berkeley Sandbox`
 3. Go to the `Developer Keys` section on the left sidebar, add an API key.
 4. Fill in each field with your own information. `Redirect_URI` should be the same as your `CANVAS_REDIRECT_URI` in `.env` (See the code block below)
-5. For your environment variables, the `CANVAS_CLIENT_ID` should be something like `2653xxxxxxxxx`; the `APP_KEY` should be the secret corresponding to it. 
+5. For your environment variables, the `CANVAS_CLIENT_ID` should be something like `2653xxxxxxxxx`; the `CANVAS_APP_KEY` should be the secret corresponding to it. 
 - Setup the following ENV variables in your .env file:
 ```
 DB_PORT (default: 5432)
@@ -74,7 +74,7 @@ DB_NAME (default: postgres)
 CANVAS_URL (No default, but if you are using instructure sandbox then it should be set as "https://www.instructure.com/canvas?domain=canvas")
 RAILS_MASTER_KEY (Elaborated more in later sections)
 CANVAS_CLIENT_ID (Ask the instructor for this. Used for authentication token request)
-APP_KEY (Ask the instructor for this. Used for authentication token request)
+CANVAS_APP_KEY (Ask the instructor for this. Used for authentication token request)
 CANVAS_REDIRECT_URI (URL to the app itself. If you are standing up the app locally then it should be "http://localhost:3000")
 ```
 
